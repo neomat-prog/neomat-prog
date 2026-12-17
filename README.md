@@ -1,16 +1,15 @@
-
 ```ts
 const kacper = {
-  role: "software engineer",
+  role: "full-stack engineer",
   years: 3,
 
   editors: ["zed", "neovim"],
 
   stack: {
-    languages: ["typescript", "go"],
-    backend: ["node", "express", "gin"],
-    frontend: ["react", "zustand", "tanstack query"],
-    infra: ["gcp", "docker", "kubernetes", "kafka"],
+    languages: ["go", "typescript"],
+    backend: ["go", "gin", "node"],
+    frontend: ["react", "nextjs", "zustand", "tanstack query"],
+    infra: ["gcp", "kubernetes", "docker", "kafka", "jenkins"],
   },
 } as const;
-
+```
